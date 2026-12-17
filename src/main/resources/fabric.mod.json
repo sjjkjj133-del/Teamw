@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"perlentracker","version":"1.0.0","name":"Perlentracker","environment":"client",
+"entrypoints":{"client":["perle.PerlenTracker"]},
+"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.4","fabric-api":"*"}}
